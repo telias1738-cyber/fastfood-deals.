@@ -1,0 +1,11 @@
+{
+  "name": "fastfood-deals",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "cheerio": "^1.0.0",
+    "lru-cache": "^10.4.3",
+    "node-fetch": "^3.3.2"
+  }
+}
